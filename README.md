@@ -1,31 +1,24 @@
-### Hi there, I'm Francisco 👋 
+### Hi, I'm Francisco 👋
 
-## Full Stack Development / Startup Developer
+**Senior Frontend Engineer (TypeScript)** with 4+ years of building for the web, and Python and NestJS backends in my side projects.
 
-- 3 YOE Full Stack Developer with a deep understanding of FrontEnd
-- Currently learning Python and Golang, looking for roles more focused on the Backend
-- Trying to get more side projects in my personal GitHub, but with a lot of contributions in private repos
-- Currently learning a lot with Boot.dev courses for Backend and expanding knowledge about advanced FrontEnd with FrontEnd Masters
+- **Most recently:** Senior Frontend Engineer at Edmachina, an edtech company (2024–2026). I started its microfrontend platform (Vue 3, Module Federation), led most of the frontend of its workflow builder, and built test and release tooling, including AI agents that help with it.
+- **Before that:** Full-stack Developer (contractor) at Bigsur, an IT consultancy (2022–2024), shipping client sites and web apps in React, Gatsby, Next.js and Vue.
+- **On the side:** building backends in Python (FastAPI, PostgreSQL) and Go, and working with AI coding agents every day: skills, evals, and a spec → issue → PR workflow.
 
-### Connect with me:
+Most of my work lives in private repos. The public ones here are side projects and learning.
 
-LinkedIn: https://www.linkedin.com/in/franciscodelacolina-fullstack/?locale=en_US
+### Side projects
 
-<br />
+- **E-commerce API and store**: NestJS, MongoDB, JWT auth and Stripe checkout, with a React + Redux Toolkit client. [amazon-clone](https://github.com/agudlc/amazon-clone)
+- **pokedexcli**: a command-line Pokédex in Go, with an HTTP client and a tested cache. [pokedexcli](https://github.com/agudlc/pokedexcli)
 
-### Languages and Tools:
+### Tools
 
-- JavaScript
-- TypeScript
-- Nest.js
-- Vue
-- Node.js
-- Nestjs
-- Git and Github
-- English C2 in Reading and Listening
+TypeScript · Vue 3 · React · Vite · Pinia · Playwright · Vitest · NestJS · Node.js · Python (FastAPI) · PostgreSQL · Go · Claude Code
 
-<br />
-<br />
+English: C2 in reading and listening.
 
-[linkedin]: https://www.linkedin.com/in/franciscodelacolina-fullstack/
----
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/franciscodelacolina-fullstack/)
