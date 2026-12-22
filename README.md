@@ -8,11 +8,6 @@
 
 Most of my work lives in private repos. The public ones here are side projects and learning.
 
-### Side projects
-
-- **E-commerce API and store**: NestJS, MongoDB, JWT auth and Stripe checkout, with a React + Redux Toolkit client. [amazon-clone](https://github.com/agudlc/amazon-clone)
-- **pokedexcli**: a command-line Pokédex in Go, with an HTTP client and a tested cache. [pokedexcli](https://github.com/agudlc/pokedexcli)
-
 ### Tools
 
 TypeScript · Vue 3 · React · Vite · Pinia · Playwright · Vitest · NestJS · Node.js · Python (FastAPI) · PostgreSQL · Go · Claude Code
